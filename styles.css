@@ -1,0 +1,38 @@
+header{
+    float:top;
+    position:relative;
+    top:16px;
+    text-align:center;
+    background-color:red;
+}
+
+nav{
+    float:top;
+    text-align:center;
+    background-color:lightskyblue;
+}
+
+section{
+    float:left;
+    background-color:plum;
+    text-align:center;
+    width:1104px;
+    height:300px;
+}
+
+aside{
+    float:right;
+    background-color:grey;
+    text-align:center;
+    width:800px;
+    height:300px;
+}
+
+footer{
+    float:bottom;
+    background-color:orange;
+    text-align:center;
+    position:relative;
+    top:250px;
+}
+
